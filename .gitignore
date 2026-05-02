@@ -1,0 +1,25 @@
+### environment ###
+.env
+.venv
+
+
+### python ###
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+
+### rust ###
+target
+
+
+### workspaces ###
+.crush
+.cursor
+.editorconfig
+.idea
+.ignore
+.vscode

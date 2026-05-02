@@ -1,0 +1,12 @@
+[dependencies]
+anyhow = '1.0.102'
+postgres = '0.19.13'
+testcontainers = { features = ['blocking'], version = '0.27.3' }
+testcontainers-modules = { features = ['postgres'], version = '0.15.0' }
+
+
+[package]
+description = 'Testcontainers for Rust example'
+name = 'testcontainers-example'
+publish = false
+edition = '2024'
